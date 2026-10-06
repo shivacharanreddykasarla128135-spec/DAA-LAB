@@ -32,3 +32,19 @@ The program demonstrates two different ways to calculate the factorial of a numb
 Conclusion
 
 From this practical, we learn that both recursive and iterative methods give the same factorial result, but they work in different ways. The recursive method is easy to understand and follows a natural mathematical definition, but it uses additional memory because of repeated function calls. The iterative method is generally more memory-efficient because it uses only a single loop. Both methods have O(n) time complexity, while recursive factorial has O(n) space complexity and iterative factorial has O(1) space complexity. Therefore, for practical programs, the iterative approach is usually preferred when memory efficiency is important.
+
+
+                                  practical 5
+Summary: Dynamic Programming is used to calculate the maximum value and identify the selected items.
+Conclusion: The program successfully solves the Knapsack problem with O(nW) time complexity
+
+                                   practical 6
+
+Summary: The method finds the order that requires the minimum number of scalar multiplications.
+Conclusion: The program successfully calculates the minimum multiplication cost with O(n³) time complexity. 
+
+
+                                   practical 7
+
+Summary: The method finds the order that requires the minimum number of scalar multiplications.
+Conclusion: The program successfully calculates the minimum multiplication cost with O(n³) time complexity.     
